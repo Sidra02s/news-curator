@@ -1,32 +1,34 @@
 
        SIDRA'S MORNING BRIEFING
-       Saturday, November 28, 2026
+       Sunday, November 29, 2026
 -----------------------------
 
 
-## 🌍 World & Politics
-• Zelenskyy's still playing bad cop, this time calling out Trump for cozying up to Putin, while Ukraine rolls out a new laser weapon. Hope it actually works. [Read more](https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon)
-• Russia's looking shifty, with a thinktank warning of potential "mass-casualty events" in Europe due to rising sabotage. Keep an eye on your news feeds for the next big scare. [Read more](https://www.theguardian.com/world/2026/nov/27/mass-casualty-event-europe-possible-russian-sabotage-says-thinktank)
+Good morning, Sidra! Sunday, November 29, 2026.
 
-## 🤖 Tech & AI
-• OpenAI is making life harder for its power users, combining Chat and Work experiences which means you'll hit those usage limits even faster. Time to rationing your brilliant AI thoughts. [Read more](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
-• The Fed's getting nervous about "off-balance sheet" AI financing, signaling a potential bubble in the making. Are we just building Skynet on borrowed money? [Read more](https://realinvestmentadvice.com/resources/blog/ai-off-balance-sheet-financing-worries-the-fed/)
-• PlayStation's creator thinks AI will make consoles obsolete, which honestly, is probably true. Enjoy your bulky boxes while they last, Sidra. [Read more](https://news.sankakucomplex.com/n/A3H2DonhaMlfgcWEb0YNpA)
+🌍 World & Politics
+• Two Médecins Sans Frontières staff were tragically killed by an Israeli strike in Gaza, a grim reminder that humanitarian workers are constantly paying the ultimate price in conflicts. [Read more](https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike)
+• Kyiv is restricting media reporting on damage to its key infrastructure from Russian strikes, a classic wartime move that signals ongoing and likely significant attacks. [Read more](https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes)
+• Trump's ongoing crackdown is shattering hopes for Guatemalans displaced by the climate crisis, spotlighting a worsening human rights issue that won't disappear anytime soon. [Read more](https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown)
 
-## 💄 Fashion & Beauty
-• Turns out Ambani's Midas touch doesn't extend to everything; Shein's big India comeback is a flop, struggling against local competition. Maybe those fast fashion hauls are finally getting a reality check. [Read more](https://m.economictimes.com/industry/services/retail/mukesh-ambani-reliance-retail-struggles-to-revive-shein-india-fortunes-fast-fashion-sales/articleshow/136176897.cms)
+🤖 Tech & AI
+• OpenAI is firing back at Apple with a countersuit, accusing them of "unlawfully pressuring vendors." This tech titan drama is about who truly controls the evolving AI ecosystem. [Read more](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+• A crucial question for cybersecurity: could AI actually break encryption? It's not just sci-fi anymore, and the implications for your data security are massive. [Read more](https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity)
+• The AFL-CIO is demanding worker protections as retail AI starts dictating hiring and scheduling. It’s important because AI’s impact on future workforces is real, and resistance is mounting. [Read more](https://bitcoinfoundation.org/news/ai/afl-cio-calls-for-worker-protections-as-retail-ai-shapes-hiring-and-scheduling/)
 
-## 💪 Health & Wellness
-• Good news for your brain: Ozempic and similar GLP-1 drugs might not just shrink your waistline, but also boost brain health and potentially lower dementia risk. Suddenly that price tag doesn't seem so bad. [Read more](https://www.healthline.com/health-news/glp-1s-ozempic-may-boost-brain-health-lower-dementia-risk)
+💪 Health & Wellness
+• GLP-1 meds like Ozempic might do more than just help with weight – new research hints they could boost brain health and even reduce dementia risk. This could be a genuine game-changer. [Read more](https://www.healthline.com/health-news/glp-1s-ozempic-may-boost-brain-health-lower-dementia-risk)
+• Studies are increasingly linking ultra-processed foods to higher risks of stroke and obesity. Another solid reason to ditch the junk, Sidra. [Read more](https://www.healthline.com/health-news/ultra-processed-foods-stroke-obesity-risk)
 
-## 🇮🇳 India
-• India's Delimitation Bill is sparking major drama, with the INDIA bloc calling it a democracy-killer that targets SCs/STs. Modi, meanwhile, is pushing it as a win for "Nari Shakti" (women's power) via the Women's Quota Bill. It's a political hot potato. [ref:1, ref:3, ref:6]
-• Nepal's PM just wrapped up a visit to India, reinforcing those "civilizational bonds." Sounds like warm fuzzy diplomacy is on the menu, keeping things stable for now. [ref:7, ref:14]
+🇮🇳 India
+• The INDIA bloc is in a frantic, last-minute scramble, trying to convince the DMK and NCP on the Delimitation Bill. Expect high-stakes political drama that will reshape future power dynamics. [ref:2, ref:6]
+• Peak XV predicts India's AI and startup scene is still in early stages, but poised for a massive boom with a surge in GPUs and new trillion-rupee companies. Your next big investment might be brewing here. [Read more](https://www.business-standard.com/companies/start-ups/india-ai-startup-boom-early-stages-rajan-anandan-peak-xv-126112800404_1.html)
+• RSS chief Bhagwat says every Indian is part of one 'kutumb' and that the youth want India to lead the world. It's strong nationalist rhetoric, but it clearly outlines a growing national ambition. [Read more](https://www.thehindu.com/news/national/rashtriya-swayamsevak-sangh-congregation-in-rohini-on-november-29-2026-mohan-bhagwat/article71757190.ece)
 
-TODAY'S TAKEAWAY: India's political landscape is heating up with the controversial Delimitation Bill, setting the stage for major legislative fireworks.
+TODAY'S TAKEAWAY: The tech giants are locked in battle over AI control, while India positions itself for a massive AI boom, confirming that the future of tech is truly unstoppable.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 09:41 UAE time
+Generated at 09:43 UAE time
