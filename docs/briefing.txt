@@ -1,31 +1,31 @@
 
        SIDRA'S MORNING BRIEFING
-       Monday, November 30, 2026
+       Tuesday, December 01, 2026
 -----------------------------
 
 
 ## 🌍 World & Politics
-• Ukraine is still a brutal mess: five more dead, but a teenager pulled alive from rubble reminds us of the stark realities of war. Still grim. [Read more](https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five)
-• Spain's PM Sánchez is out after an election defeat. European politics proving just as dramatic as ever, though probably not on your immediate radar. [Read more](https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news)
+• Russia just keeps being Russia: the British ambassador’s residence in Kyiv got hit by a ‘reckless Russian attack.’ It’s a stark reminder that peace is still a distant dream. [Read more](https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates)
 
 ## 🤖 Tech & AI
-• The 'Godmother of AI,' Fei-Fei Li, has a new, rather chilling take: she once shunned weaponized AI, but now says war will just use it anyway. A bleak but probably realistic shift. [Read more](https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/)
-• Even celebrities like Cate Blanchett and Kate Winslet are calling for action against malicious AI deepfakes. Your face isn't safe, Sidra. [Read more](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes)
-• Are we contemplating AI too deeply? One letter suggests AI might not have a soul, but our encounters with it could transform ours. Deep thoughts for your Monday. [Read more](https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours)
+• Apparently, AI isn't just for predicting your next Amazon purchase; it’s also excellent at enabling hacks, like the one that hit the DWP. Just what we needed, more sophisticated digital threats. [Read more](https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham)
+• Nvidia and SpaceX are teaming up to put AI servers, packed with GPUs, onto satellites next year. So, the future of AI is literally out of this world, or at least in orbit. [Read more](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)
+• Major celebs like Blanchett and Winslet are finally demanding action against ‘malicious’ AI deepfakes. Nobody wants their face on something they didn't do, and it’s about time someone with a voice took a stand. [Read more](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes)
 
 ## 💪 Health & Wellness
-• Ozempic (and other GLP-1s) might do more than just weight loss: new research suggests they could boost brain health and potentially lower dementia risk. Keep an eye on this. [Read more](https://www.healthline.com/health-news/glp-1s-ozempic-may-boost-brain-health-lower-dementia-risk)
-• Still eating ultra-processed foods? Studies are piling up linking them to increased stroke and obesity risk. Time to rethink that mid-afternoon snack. [Read more](https://www.healthline.com/health-news/ultra-processed-foods-stroke-obesity-risk)
+• Good news for the future of medicine: a new AI system could give doctors expert advice for HIV patients, helping them make better, faster decisions. Technology *can* be used for good, who knew? [Read more](https://www.healthline.com/health-news/next-gen-ai-may-improve-hiv-health-outcomes)
+• Those GLP-1 drugs (think Ozempic) might do more than help with weight; new research suggests they could boost brain health and even reduce dementia risk. Suddenly, that shot looks even more appealing. [Read more](https://www.healthline.com/health-news/glp-1s-ozempic-may-boost-brain-health-lower-dementia-risk)
+• And just when you thought GLP-1s couldn't get any better, studies indicate they may also help prevent breast cancer recurrence. Talk about an all-rounder. [Read more](https://www.healthline.com/health-news/can-glp-1s-ozempic-mounjaro-reduce-breast-cancer-recurrence)
 
 ## 🇮🇳 India
-• PM Modi had a PR-friendly lunch with prominent women MPs (Kanimozhi, Supriya Sule, Harsimrat Badal) in parliament. Optics or actual substance? You decide. [Read more](https://www.ndtv.com/india-news/kanimozhi-supriya-sule-harsimrat-badal-join-pm-narendra-modi-lunch-with-women-mps-12396334#publisher=newsstand)
-• India's space game is heating up: Bengaluru-based Astrobase just raised $75M to build SpaceX-style reusable rockets. Get ready for an Indian Falcon 9. [Read more](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
-• Big news for local manufacturing: US medtech major Intuitive is setting up its first India unit in Tamil Nadu. Good for jobs, good for healthcare infrastructure. [Read more](https://www.thehindu.com/news/national/tamil-nadu/us-medtech-major-intuitive-to-set-up-first-india-manufacturing-unit-in-tamil-nadu/article71760441.ece)
+• Modi is flexing his political muscles by reviving a divisive bill to redraw India’s electoral map and increase parliamentary seats. This is a monumental move, potentially reshaping India's democracy for decades. [ref:2, ref:10]
+• India's facing a tough call as Trump threatens new tariffs, forcing Modi to choose between economic stability and political maneuvering. It's an economic pressure cooker, party of one. [Read more](https://m.economictimes.com/opinion/et-commentary/trump-tariffs-threaten-india-again-the-tough-choice-between-trade-and-politics/articleshow/136272950.cms)
+• Amidst all the map-reshaping, PM Modi is touting the delimitation success as a "Big Day For Nari Shakti" – focusing on women's empowerment while simultaneously overhauling the system. Convenient timing, indeed. [Read more](https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand)
 
-TODAY'S TAKEAWAY: The AI giants are openly admitting the technology is going to war, so probably time to adjust our expectations.
+TODAY'S TAKEAWAY: India's political landscape is about to get a controversial, decade-defining makeover under Modi, overshadowing everything else.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 10:53 UAE time
+Generated at 18:25 UAE time
