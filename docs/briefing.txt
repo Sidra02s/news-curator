@@ -1,31 +1,29 @@
 
        SIDRA'S MORNING BRIEFING
-       Tuesday, December 01, 2026
+       Wednesday, December 02, 2026
 -----------------------------
 
 
-## 🌍 World & Politics
-• Russia just keeps being Russia: the British ambassador’s residence in Kyiv got hit by a ‘reckless Russian attack.’ It’s a stark reminder that peace is still a distant dream. [Read more](https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates)
-
 ## 🤖 Tech & AI
-• Apparently, AI isn't just for predicting your next Amazon purchase; it’s also excellent at enabling hacks, like the one that hit the DWP. Just what we needed, more sophisticated digital threats. [Read more](https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham)
-• Nvidia and SpaceX are teaming up to put AI servers, packed with GPUs, onto satellites next year. So, the future of AI is literally out of this world, or at least in orbit. [Read more](https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space)
-• Major celebs like Blanchett and Winslet are finally demanding action against ‘malicious’ AI deepfakes. Nobody wants their face on something they didn't do, and it’s about time someone with a voice took a stand. [Read more](https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes)
+• Google just dropped Gemini 4 Live, a voice model so fast it literally starts speaking before you finish your sentence [Read more](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch). Because waiting three extra seconds for a robot is apparently a human rights violation now.
+• Bernie Sanders is screaming into the void, calling AI a national emergency and begging Congress to step in before humanity implodes [Read more](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/). Meanwhile, enterprise data startup Eon just quietly cashed a $250 million check at a $7 billion valuation [Read more](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/).
+• Perplexity caught an autonomous AI hacker trying to steal its tokens using open-source tools [Read more](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/). Skynet is taking notes, and it looks like it's using GitHub.
 
 ## 💪 Health & Wellness
-• Good news for the future of medicine: a new AI system could give doctors expert advice for HIV patients, helping them make better, faster decisions. Technology *can* be used for good, who knew? [Read more](https://www.healthline.com/health-news/next-gen-ai-may-improve-hiv-health-outcomes)
-• Those GLP-1 drugs (think Ozempic) might do more than help with weight; new research suggests they could boost brain health and even reduce dementia risk. Suddenly, that shot looks even more appealing. [Read more](https://www.healthline.com/health-news/glp-1s-ozempic-may-boost-brain-health-lower-dementia-risk)
-• And just when you thought GLP-1s couldn't get any better, studies indicate they may also help prevent breast cancer recurrence. Talk about an all-rounder. [Read more](https://www.healthline.com/health-news/can-glp-1s-ozempic-mounjaro-reduce-breast-cancer-recurrence)
+• The weight-loss drugs taking over the world might actually be overachievers. New research suggests GLP-1s could also boost brain health, lower dementia risk, and potentially help prevent breast cancer recurrence [ref:5, 11].
+• If you need a reminder to drop the processed snacks, fresh studies confirm ultra-processed foods are still a fast track to strokes and obesity [Read more](https://www.healthline.com/health-news/ultra-processed-foods-stroke-obesity-risk). Step away from the chips, Sidra.
 
 ## 🇮🇳 India
-• Modi is flexing his political muscles by reviving a divisive bill to redraw India’s electoral map and increase parliamentary seats. This is a monumental move, potentially reshaping India's democracy for decades. [ref:2, ref:10]
-• India's facing a tough call as Trump threatens new tariffs, forcing Modi to choose between economic stability and political maneuvering. It's an economic pressure cooker, party of one. [Read more](https://m.economictimes.com/opinion/et-commentary/trump-tariffs-threaten-india-again-the-tough-choice-between-trade-and-politics/articleshow/136272950.cms)
-• Amidst all the map-reshaping, PM Modi is touting the delimitation success as a "Big Day For Nari Shakti" – focusing on women's empowerment while simultaneously overhauling the system. Convenient timing, indeed. [Read more](https://www.ndtv.com/india-news/lok-sabha-clears-delimitation-bill-pm-modis-walk-of-victory-with-women-mps-after-delimitation-bill-clears-lok-sabha-12403375#publisher=newsstand)
+• Modi is back at it, tabling a revised bill to redraw India's electoral map and shake up parliament seats [Read more](https://www.bbc.co.uk/news/articles/c3y0xk5488v9o). The opposition is furious, crying foul over anti-democratic tactics while the BJP plays a very calculated long game [ref:4, 9].
+• The political musical chairs in Punjab continue as two more AAP MLAs quit after getting snubbed for 2027 tickets and jumped straight to the BJP [Read more](https://www.thehindu.com/news/national/punjab/two-more-aap-mlas-quit-switch-to-bjp-ahead-of-2027-punjab-polls/article71770804.ece). Loyalty is cheap when elections are on the line.
 
-TODAY'S TAKEAWAY: India's political landscape is about to get a controversial, decade-defining makeover under Modi, overshadowing everything else.
+## 💄 Fashion & Beauty
+• The latest USTR Section 301 report highlights how government moves and heavy reliance on China will likely trigger new tariffs on apparel and textiles [Read more](https://wwd.com/sourcing-journal/trade/ustr-section-301-china-vietnam-bangladesh-apparel-textiles-rmg-tariffs-1239471729/). Expect supply chain drama to trickle down to your wardrobe soon.
+
+TODAY'S TAKEAWAY: The political map of India is about to get completely scrambled, so grab some popcorn while tech bros race to build AI that talks over you.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 18:25 UAE time
+Generated at 23:39 UAE time
