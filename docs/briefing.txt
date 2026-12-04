@@ -1,29 +1,24 @@
 
        SIDRA'S MORNING BRIEFING
-       Wednesday, December 02, 2026
+       Friday, December 04, 2026
 -----------------------------
 
 
 ## 🤖 Tech & AI
-• Google just dropped Gemini 4 Live, a voice model so fast it literally starts speaking before you finish your sentence [Read more](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch). Because waiting three extra seconds for a robot is apparently a human rights violation now.
-• Bernie Sanders is screaming into the void, calling AI a national emergency and begging Congress to step in before humanity implodes [Read more](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/). Meanwhile, enterprise data startup Eon just quietly cashed a $250 million check at a $7 billion valuation [Read more](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/).
-• Perplexity caught an autonomous AI hacker trying to steal its tokens using open-source tools [Read more](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/). Skynet is taking notes, and it looks like it's using GitHub.
+• Nvidia boss Jensen Huang is having a terrible week after Elizabeth Warren called for his criminal prosecution following some very questionable congressional testimony [Read more](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/). Between that and panic over AI cracking encryption, the tech bro meltdown is officially in full swing [Read more](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors).
+• Federal agencies are scrambling to upgrade cybersecurity to post-quantum cryptography before AI advances break everything we thought was secure [Read more](https://www.pymnts.com/cybersecurity/2026/federal-agencies-push-rapid-cybersecurity-upgrades-amid-rapid-ai-advances/). 
 
 ## 💪 Health & Wellness
-• The weight-loss drugs taking over the world might actually be overachievers. New research suggests GLP-1s could also boost brain health, lower dementia risk, and potentially help prevent breast cancer recurrence [ref:5, 11].
-• If you need a reminder to drop the processed snacks, fresh studies confirm ultra-processed foods are still a fast track to strokes and obesity [Read more](https://www.healthline.com/health-news/ultra-processed-foods-stroke-obesity-risk). Step away from the chips, Sidra.
+• New research suggests GLP-1 drugs like Ozempic might actually help prevent breast cancer recurrence in overweight patients [Read more](https://www.healthline.com/health-news/can-glp-1s-ozempic-mounjaro-reduce-breast-cancer-recurrence). Science moves fast, but the wellness industry obsession with weight management moves faster.
+• If you needed another reason to side-eye your afternoon snack, studies confirm ultra-processed foods are directly linked to higher stroke and obesity risks [Read more](https://www.healthline.com/health-news/ultra-processed-foods-stroke-obesity-risk). 
 
 ## 🇮🇳 India
-• Modi is back at it, tabling a revised bill to redraw India's electoral map and shake up parliament seats [Read more](https://www.bbc.co.uk/news/articles/c3y0xk5488v9o). The opposition is furious, crying foul over anti-democratic tactics while the BJP plays a very calculated long game [ref:4, 9].
-• The political musical chairs in Punjab continue as two more AAP MLAs quit after getting snubbed for 2027 tickets and jumped straight to the BJP [Read more](https://www.thehindu.com/news/national/punjab/two-more-aap-mlas-quit-switch-to-bjp-ahead-of-2027-punjab-polls/article71770804.ece). Loyalty is cheap when elections are on the line.
+• Prime Minister Modi is pushing hard for the delimitation bills and women's reservation quota, while critics argue the map-redrawing is just a blueprint for permanent BJP rule [ref:2, 3, 6]. Naturally, Modi used the debate to take swipes at Congress and the Samajwadi Party for good measure [ref:1, 9].
 
-## 💄 Fashion & Beauty
-• The latest USTR Section 301 report highlights how government moves and heavy reliance on China will likely trigger new tariffs on apparel and textiles [Read more](https://wwd.com/sourcing-journal/trade/ustr-section-301-china-vietnam-bangladesh-apparel-textiles-rmg-tariffs-1239471729/). Expect supply chain drama to trickle down to your wardrobe soon.
-
-TODAY'S TAKEAWAY: The political map of India is about to get completely scrambled, so grab some popcorn while tech bros race to build AI that talks over you.
+TODAY'S TAKEAWAY: Tech titans are facing criminal threats and cryptographic meltdowns while Indian politics gets a massive, high-stakes map makeover.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 23:39 UAE time
+Generated at 02:45 UAE time
