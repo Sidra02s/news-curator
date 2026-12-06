@@ -1,29 +1,32 @@
 
        SIDRA'S MORNING BRIEFING
-       Saturday, December 05, 2026
+       Sunday, December 06, 2026
 -----------------------------
 
 
+## 🌍 World & Politics
+• The head of MI6 warns Britain to buckle up for tumultuous geopolitical shifts as threats from Russia, Iran, and AI edge closer to home [Read more](https://www.dailymail.com/news/article-16347019/MI6-chief-warns-world-buckle-extraordinary-changes-ahead-major-speech-highlighting-threats-posed-Russia-Iran-AI.html).
+• An Anthropic investor is going full doomsday, telling the BBC we need global AI regulations immediately or risk human extinction in the next few years [Read more](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o).
+
 ## 🤖 Tech & AI
-• OpenAI is apparently getting cagey, with independent evaluators complaining about being restricted inside the lab [Read more](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/).
-• If you thought your garage door was safe from the AI data-grab, think again because Chamberlain is giving itself a permanent license to harvest your data [Read more](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license).
-• Nvidia just admitted to the US Senate that its chips are still getting smuggled into China, because rules are apparently optional when billions of dollars are on the line [Read more](https://punchng.com/nvidia-ceo-acknowledges-ai-chip-smuggling-into-china-despite-us-restrictions/).
+• OpenAI and Anthropic dropped a joint warning about newly found mathematical weaknesses in the cryptography that holds internet security together, though they claim it is not an immediate threat [Read more](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) [Read more](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/).
+• Zalando claims AI shopping agents are sending them European fashion consumers who click a few times and actually buy [Read more](https://thenextweb.com/news/graeme-smith-zalando-ai-agents-geo-tnw-podcast).
 
 ## 💄 Fashion & Beauty
-• French luxury beauty house Eisenberg Paris is officially launching in India via Sephora to cash in on our rapidly growing appetite for high-end skincare [Read more](https://m.economictimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/french-luxury-beauty-house-eisenberg-paris-makes-india-foray-in-tie-up-with-sephora/articleshow/136411485.cms).
+• Zalando's tech leadership notes that AI agents are heavily driving fashion discovery and early purchase behavior across Europe [Read more](https://thenextweb.com/news/graeme-smith-zalando-ai-agents-geo-tnw-podcast).
 
 ## 💪 Health & Wellness
-• New research suggests that GLP-1 drugs like Ozempic might actually help lower the risk of breast cancer recurrence for people dealing with obesity [Read more](https://www.healthline.com/health-news/can-glp-1s-ozempic-mounjaro-reduce-breast-cancer-recurrence).
-• Researchers have built a fresh AI tool designed to give doctors rapid, expert advice to improve HIV health outcomes [Read more](https://www.healthline.com/health-news/next-gen-ai-may-improve-hiv-health-outcomes).
+• New AI tools are stepping in to help doctors make sharper, faster decisions for managing HIV patient outcomes [Read more](https://www.healthline.com/health-news/next-gen-ai-may-improve-hiv-health-outcomes).
+• Promising research suggests GLP-1 drugs like Ozempic might help overweight or obese patients lower their risk of breast cancer recurrence [Read more](https://www.healthline.com/health-news/can-glp-1s-ozempic-mounjaro-reduce-breast-cancer-recurrence).
 
 ## 🇮🇳 India
-• Modi just pushed a massive parliamentary overhaul and delimitation bill through, leaving critics screaming gerrymandering and power grab while he claims it is all for women [ref:3, 5].
-• Lokesh Nara is cheering on the new 33 percent women quota bill, though the opposition is warning it could squeeze out marginalized groups and sideline rivals [ref:1, 7].
+• Prime Minister Modi is leaning hard into a Nari Shakti narrative, rallying massive crowds in Tirupati to celebrate the women's quota bill and future political representation [ref:1, ref:2].
+• PM Modi also dropped a Spotify Wrapped-style 2026 recap highlighting women in power, semiconductor chips, and space tech [Read more](https://www.ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462#publisher=newsstand).
 
-TODAY'S TAKEAWAY: Modi is redrawing India's political map under the guise of women empowerment, while Big Tech continues to find clever new ways around regulations and data privacy.
+TODAY'S TAKEAWAY: AI is suddenly everywhere from your internet security flaws to India's political strategy, so buckle up.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 10:01 UAE time
+Generated at 09:44 UAE time
