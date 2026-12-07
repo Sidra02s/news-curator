@@ -1,32 +1,30 @@
 
        SIDRA'S MORNING BRIEFING
-       Sunday, December 06, 2026
+       Monday, December 07, 2026
 -----------------------------
 
 
-## 🌍 World & Politics
-• The head of MI6 warns Britain to buckle up for tumultuous geopolitical shifts as threats from Russia, Iran, and AI edge closer to home [Read more](https://www.dailymail.com/news/article-16347019/MI6-chief-warns-world-buckle-extraordinary-changes-ahead-major-speech-highlighting-threats-posed-Russia-Iran-AI.html).
-• An Anthropic investor is going full doomsday, telling the BBC we need global AI regulations immediately or risk human extinction in the next few years [Read more](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o).
-
 ## 🤖 Tech & AI
-• OpenAI and Anthropic dropped a joint warning about newly found mathematical weaknesses in the cryptography that holds internet security together, though they claim it is not an immediate threat [Read more](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography) [Read more](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/).
-• Zalando claims AI shopping agents are sending them European fashion consumers who click a few times and actually buy [Read more](https://thenextweb.com/news/graeme-smith-zalando-ai-agents-geo-tnw-podcast).
+• Apple is reportedly cooking up a dedicated App Store specifically for AI agents, meaning Siri might actually become useful soon [Read more](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store).
+• Even the CEO of AI detector startup Pangram admits their tool is not infallible, so maybe we can finally stop ruining academic integrity witch hunts [Read more](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/).
+• A UK minister called doomsday AI extinction warnings hyperbolic, betting instead on tech being transformational [Read more](https://www.dailymail.com/news/article-16348687/Warnings-AI-trigger-human-extinction-OTT-Labour-minister.html).
 
 ## 💄 Fashion & Beauty
-• Zalando's tech leadership notes that AI agents are heavily driving fashion discovery and early purchase behavior across Europe [Read more](https://thenextweb.com/news/graeme-smith-zalando-ai-agents-geo-tnw-podcast).
+• Zalando says European shoppers coming via AI agents click a few times and immediately buy, proving robots make better impulse buyers than we do [Read more](https://thenextweb.com/news/graeme-smith-zalando-ai-agents-geo-tnw-podcast).
 
 ## 💪 Health & Wellness
-• New AI tools are stepping in to help doctors make sharper, faster decisions for managing HIV patient outcomes [Read more](https://www.healthline.com/health-news/next-gen-ai-may-improve-hiv-health-outcomes).
-• Promising research suggests GLP-1 drugs like Ozempic might help overweight or obese patients lower their risk of breast cancer recurrence [Read more](https://www.healthline.com/health-news/can-glp-1s-ozempic-mounjaro-reduce-breast-cancer-recurrence).
+• New research shows promising hormone therapies and GLP-1s could actually help reduce breast cancer recurrence risks [Read more](https://www.healthline.com/health-news/three-therapies-reduce-breast-cancer-recurrence).
+• Meanwhile, teen boys are dangerously experimenting with cancer drugs in a viral heightmaxxing trend that needs to stop yesterday [Read more](https://www.healthline.com/health-news/dangerous-heightmaxxing-trend).
 
 ## 🇮🇳 India
-• Prime Minister Modi is leaning hard into a Nari Shakti narrative, rallying massive crowds in Tirupati to celebrate the women's quota bill and future political representation [ref:1, ref:2].
-• PM Modi also dropped a Spotify Wrapped-style 2026 recap highlighting women in power, semiconductor chips, and space tech [Read more](https://www.ndtv.com/india-news/women-in-power-chips-pm-modis-spotify-wrapped-style-recap-of-2026-achievements-12424462#publisher=newsstand).
+• PM Modi rallied three lakh women in Tirupati to hype up the new women's quota bill, promising a massive reshape of Indian representative politics [Read more](https://timesofindia.indiatimes.com/city/vijayawada/in-tirupati-pm-modi-hails-nari-shakti-in-first-event-since-womens-quota-bill-says-it-will-shape-indias-political-future/articleshow/136464166.cms).
+• Despite 7 percent growth and low inflation, India is weirdly struggling to attract capital, pointing to deeper exchange rate troubles than a simple blip [Read more](https://www.livemint.com/opinion/online-views/rupee-recovery-indias-exchange-rate-troubles-more-than-a-short-term-balance-of-payments-issue-11796299685959.html).
+• West Bengal just passed bills to simplify investment clearances and decriminalise minor offences, which is a rare win for bureaucratic sanity [Read more](https://www.thehindu.com/news/national/west-bengal/west-bengal-assembly-session-updates-december-7-2026/article71786608.ece).
 
-TODAY'S TAKEAWAY: AI is suddenly everywhere from your internet security flaws to India's political strategy, so buckle up.
+TODAY'S TAKEAWAY: AI is infiltrating everything from fashion shopping to your phone apps, while Indian politics gets a massive shakeup with the women's reservation push.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 09:44 UAE time
+Generated at 10:50 UAE time
