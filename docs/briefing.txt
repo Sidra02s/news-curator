@@ -1,30 +1,25 @@
 
        SIDRA'S MORNING BRIEFING
-       Friday, December 11, 2026
+       Saturday, December 12, 2026
 -----------------------------
 
 
-## 🌍 World & Politics
-• Russian strikes on buses in Zaporizhzhia killed 25 people, marking another devastating escalation in the region [Read more](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates). This is a brutal reminder of the ongoing human cost that rarely lets up.
+World & Politics
+• Prime Minister Narendra Modi is in Toronto meeting Prime Minister Mark Carney, marking a lightning-fast diplomatic turnaround for Canada-India relations [Read more](https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139). Not everyone is thrilled, though, with activists accusing Ottawa of trading accountability for economic gains [Read more](https://www.cbc.ca/news/canada/toronto/inderjeet-singh-gosal-slams-carney-putting-trade-over-accountability-modi-visits-canada-9.7456477). 
 
-## 🤖 Tech & AI
-• Elizabeth Warren is gunning for the AI industry as incoming Senate Banking Committee chair, even threatening executives with prison time [Read more](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang). Silicon Valley’s golden era of zero accountability might finally be hitting a wall.
-• Meanwhile, Google DeepMind co-founder Shane Legg puts the odds of human-level AI arriving in the next few years at a staggering 70 percent [Read more](https://www.nzherald.co.nz/rotorua-daily-post/news/google-deepmind-co-founder-shane-legg-reflects-on-his-rotorua-roots-and-the-future-of-ai/premium/PMN6X54ZDZAGTORFXOJAB6CKRQ/). If that timeline doesn't terrify you a little bit, you aren't paying attention.
-• U.S. officials are eyeing a soft nationalization of AI, though bizarrely, Silicon Valley lifestyles involving foreign citizenship and drug use might tank their security clearances [Read more](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/). Bureaucracy meets tech bros—what could possibly go wrong.
+Tech & AI
+• Google is upgrading its SynthID Detector to spot C2PA metadata, making it easier to flag AI-generated media and track its origins [Read more](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video). Meanwhile, Washington is toying with the idea of nationalizing AI, which is hilarious given how many tech bros would instantly fail basic security clearances over lifestyle choices [Read more](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/).
 
-## 💪 Health & Wellness
-• New hormone therapies like giredestrant and GLP-1s are showing real promise in cutting down the risk of breast cancer recurrence [Read more](https://www.healthline.com/health-news/three-therapies-reduce-breast-cancer-recurrence). This is genuinely important science worth watching.
-• Teen boys are now experimenting with cancer drugs in a viral heightmaxxing trend to grow taller [ref:7, ref:12]. TikTok health trends have officially crossed into the realm of absolute lunacy.
+Health & Wellness
+• Exciting news in oncology as new hormone therapies and GLP-1s show promise in lowering breast cancer recurrence risks [Read more](https://www.healthline.com/health-news/three-therapies-reduce-breast-cancer-recurrence). On the more bizarre side of the internet, teenage boys are dangerously experimenting with cancer drugs in a viral heightmaxxing trend [Read more](https://www.healthline.com/health-news/dangerous-heightmaxxing-trend).
 
-## 🇮🇳 India
-• Prime Minister Modi is heading to Toronto to cap off a shockingly fast diplomatic turnaround with Canadian Prime Minister Mark Carney [Read more](https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139). Geopolitics moves fast, but this pivot is giving whiplash.
-• Karnataka's legislature passed a new Cow Protection Bill amid fierce BJP protests, replacing older laws with slightly adjusted rules on cattle sales [Read more](https://www.thehindu.com/news/national/karnataka/assembly-passes-karnataka-protection-of-cow-and-preservation-of-cattle-bill-2026-replaces-law-that-had-draconian-provision/article71803232.ece). 
-• Congress is accusing MK Stalin of disrespecting Sonia Gandhi during a Chennai visit by making her wait for two hours [Read more](https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMigwJBVV95cUxNQzVtWmlOVUU2d3Z1V1BzdU1QYnJtbVJVOW1fOWhzVmp2VE9FX1RPTTFfVmkyRlQ1RzAxbVZvTG1WTV9za09ucFYxOEtnWnpIckFERTZ5SHhDVDZUX216WmJXZzFLUlNMVUNER2xtQzMzdE5fLTF6UENiWVRjOFVQQjlSOUZqNHVzczhMVy1GRk05cGhPLXFHWWt2VFVnRjIwX3l3a1BVeGdPWlhQLUp3eS1VY1ZRMHp5emxaRWcxX2ZVMG9TcFkyY0MtclJvSWFuLW9sTGgyYUpKa1pJVGZ2TmhOZmVUbVplVGFTdVBsdHkzeU1mTnU2VmE5dXZEejZ2R3lN?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD0N1xlU2zd7vpRW4oHi3bEE5j4_E3VEUg81Lz2k4jYiulKSbXRwosjkb1Uhnw3y1r0SDujJ4--XBCwaCOoQprFkTOBDFU8). Drama never takes a holiday in Indian coalition politics.
+India
+• Bihar Chief Minister Samrat Choudhary is digging up the nineties by reminding everyone of Lalu Yadav's old BJP ties amidst current INDIA bloc drama [Read more](https://www.ndtv.com/india-news/samrat-choudhary-recalls-lalu-yadavs-bjp-ties-from-1990s-amid-india-bloc-strain-12455311#publisher=newsstand). Meanwhile, Rahul Gandhi held a triumphant roadshow in Jaipur following Congress sweeping the local panchayat polls [Read more](https://www.thehindu.com/news/national/rajasthan/rahul-gandhi-holds-roadshow-in-jaipur-after-congresss-victory-in-panchayat-polls/article71808346.ece).
 
-TODAY'S TAKEAWAY: Lawmakers are sharpening their knives for big tech and AI executives, while medical breakthroughs and viral internet idiocy battle for space in our health feeds.
+TODAY'S TAKEAWAY: Modi and Carney are sealing a major diplomatic thaw in Toronto, proving that cold geopolitics can warm up fast when trade is on the table.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 17:27 UAE time
+Generated at 16:20 UAE time
