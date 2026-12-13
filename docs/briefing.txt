@@ -1,25 +1,29 @@
 
        SIDRA'S MORNING BRIEFING
-       Saturday, December 12, 2026
+       Sunday, December 13, 2026
 -----------------------------
 
 
-World & Politics
-• Prime Minister Narendra Modi is in Toronto meeting Prime Minister Mark Carney, marking a lightning-fast diplomatic turnaround for Canada-India relations [Read more](https://www.cbc.ca/news/world/india-modi-visit-canada-diplomatic-renewal-9.7453139). Not everyone is thrilled, though, with activists accusing Ottawa of trading accountability for economic gains [Read more](https://www.cbc.ca/news/canada/toronto/inderjeet-singh-gosal-slams-carney-putting-trade-over-accountability-modi-visits-canada-9.7456477). 
+🌍 World & Politics
 
-Tech & AI
-• Google is upgrading its SynthID Detector to spot C2PA metadata, making it easier to flag AI-generated media and track its origins [Read more](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video). Meanwhile, Washington is toying with the idea of nationalizing AI, which is hilarious given how many tech bros would instantly fail basic security clearances over lifestyle choices [Read more](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/).
+• Benjamin Netanyahu has officially exited the Israeli government, though he is still finding time to endorse a volatile anti-government protest [ref: 5, 11]. Meanwhile, Putin is phoning it in for the G20 via video link while Trump preps for a Miami summit [ref: 15].
 
-Health & Wellness
-• Exciting news in oncology as new hormone therapies and GLP-1s show promise in lowering breast cancer recurrence risks [Read more](https://www.healthline.com/health-news/three-therapies-reduce-breast-cancer-recurrence). On the more bizarre side of the internet, teenage boys are dangerously experimenting with cancer drugs in a viral heightmaxxing trend [Read more](https://www.healthline.com/health-news/dangerous-heightmaxxing-trend).
+🤖 Tech & AI
 
-India
-• Bihar Chief Minister Samrat Choudhary is digging up the nineties by reminding everyone of Lalu Yadav's old BJP ties amidst current INDIA bloc drama [Read more](https://www.ndtv.com/india-news/samrat-choudhary-recalls-lalu-yadavs-bjp-ties-from-1990s-amid-india-bloc-strain-12455311#publisher=newsstand). Meanwhile, Rahul Gandhi held a triumphant roadshow in Jaipur following Congress sweeping the local panchayat polls [Read more](https://www.thehindu.com/news/national/rajasthan/rahul-gandhi-holds-roadshow-in-jaipur-after-congresss-victory-in-panchayat-polls/article71808346.ece).
+• Chatbots are now actively stranding hikers in the wilderness with bad advice, proving once again that you should talk to a human instead of an LLM [ref: 2]. OpenAI and Anthropic safety alumni are begging lawmakers to rein in their former employers before things go completely off the rails [ref: 8].
 
-TODAY'S TAKEAWAY: Modi and Carney are sealing a major diplomatic thaw in Toronto, proving that cold geopolitics can warm up fast when trade is on the table.
+💪 Health & Wellness
+
+• Teen boys are currently ruining their endocrine systems with cancer drugs in a viral heightmaxxing trend, which is a terrifying new low for internet wellness culture [ref: 13]. On the brighter side, new hormone therapies and GLP-1s are showing real promise in lowering breast cancer recurrence risks [ref: 3].
+
+🇮🇳 India
+
+• Narendra Modi has landed in Toronto to lock down a trade deal with Canadian PM Mark Carney, aiming to officially thaw out diplomatic ice after that messy 2023 spat [ref: 6, 12, 9]. Back home, the UP Cabinet has officially stamped the Prime Minister's name onto the Jewar airport because subtle ego is clearly dead [ref: 1].
+
+TODAY'S TAKEAWAY: Modi is busy resetting international trade ties in Canada while domestic tech and wellness spaces are descending into a hilarious mix of chatbot wilderness fails and terrifying teen supplement trends.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 16:20 UAE time
+Generated at 15:20 UAE time
