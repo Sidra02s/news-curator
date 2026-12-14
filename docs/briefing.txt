@@ -1,29 +1,28 @@
 
        SIDRA'S MORNING BRIEFING
-       Sunday, December 13, 2026
+       Monday, December 14, 2026
 -----------------------------
 
 
-🌍 World & Politics
+## 🤖 Tech & AI
+• The AI debt bubble is getting so wild that SpaceX might accidentally walk away with a two trillion dollar monopoly on data-center infrastructure [Read more](https://www.nextbigfuture.com/2026/12/ai-debt-crisis-handing-spacex-a-2-trillion-monopoly.html).
+• Meanwhile, Anthropic CEO Dario Amodei is warning that the tech is terrifyingly unpredictable, which is great for our collective anxiety [Read more](https://biztoc.com/x/becf0e6a272c9994).
+• If you need further proof we are living in a simulation, AI-generated viking slop is invading the internet with unsettling far-right undertones [Read more](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/), and glitchy chat bots are literally stranding hikers in the wilderness [Read more](https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers). Maybe just talk to a human.
 
-• Benjamin Netanyahu has officially exited the Israeli government, though he is still finding time to endorse a volatile anti-government protest [ref: 5, 11]. Meanwhile, Putin is phoning it in for the G20 via video link while Trump preps for a Miami summit [ref: 15].
+## 💪 Health & Wellness
+• New medical research shows promising hormone therapies and GLP-1s are making actual headway in reducing breast cancer recurrence risks [Read more](https://www.healthline.com/health-news/three-therapies-reduce-breast-cancer-recurrence).
+• Period-tracking apps are proving to be diagnostic lifesavers, helping young women catch early signs of cancer and manage chronic conditions that traditionally get ignored [Read more](https://nypost.com/2026/11/17/health/period-tracker-apps-are-helping-women-diagnose-and-manage-diseases/).
+• Mindy Kaling is getting refreshingly candid about why using GLP-1s for weight loss has felt liberating for her [Read more](https://www.healthline.com/health-news/mindy-kaling-reveals-glp-1-for-weight-loss), while experts are reminding everyone that 80 percent of women suffer from uterine fibroids in silence [Read more](https://www.cbsnews.com/news/fibroids-women-healthful/) — time to stop whispering about women's health.
 
-🤖 Tech & AI
+## 🇮🇳 India
+• Narendra Modi is in Toronto meeting with Prime Minister Mark Carney to lock down a provisional trade deal and nearly a dozen new agreements [ref:3, 9]. 
+• Back home, domestic travel is a mess as an IndiGo glitch sent Mumbai-Delhi airfares soaring to a ridiculous 33,000 rupees [Read more](https://www.ndtv.com/india-news/as-mumbai-delhi-airfares-touch-rs-33-000-amid-indigo-glitch-a-special-train-announced-12462096#publisher=newsstand).
+• Political drama is also heating up within the INDIA bloc as members publicly slam DMK for backing the BJP delimitation formula [Read more](https://www.thehindu.com/news/national/tamil-nadu/india-bloc-leaders-criticise-dmk-for-supporting-bjps-delimitation-formula/article71814553.ece).
 
-• Chatbots are now actively stranding hikers in the wilderness with bad advice, proving once again that you should talk to a human instead of an LLM [ref: 2]. OpenAI and Anthropic safety alumni are begging lawmakers to rein in their former employers before things go completely off the rails [ref: 8].
-
-💪 Health & Wellness
-
-• Teen boys are currently ruining their endocrine systems with cancer drugs in a viral heightmaxxing trend, which is a terrifying new low for internet wellness culture [ref: 13]. On the brighter side, new hormone therapies and GLP-1s are showing real promise in lowering breast cancer recurrence risks [ref: 3].
-
-🇮🇳 India
-
-• Narendra Modi has landed in Toronto to lock down a trade deal with Canadian PM Mark Carney, aiming to officially thaw out diplomatic ice after that messy 2023 spat [ref: 6, 12, 9]. Back home, the UP Cabinet has officially stamped the Prime Minister's name onto the Jewar airport because subtle ego is clearly dead [ref: 1].
-
-TODAY'S TAKEAWAY: Modi is busy resetting international trade ties in Canada while domestic tech and wellness spaces are descending into a hilarious mix of chatbot wilderness fails and terrifying teen supplement trends.
+TODAY'S TAKEAWAY: The AI financial and reliability bubble is finally bursting into plain sight, while high-stakes diplomacy is reshaping trade from Ottawa to New Delhi.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 15:20 UAE time
+Generated at 16:42 UAE time
