@@ -1,28 +1,31 @@
 
        SIDRA'S MORNING BRIEFING
-       Monday, December 14, 2026
+       Tuesday, December 15, 2026
 -----------------------------
 
 
+## 🌍 World & Politics
+• The G20 wrapped up its declaration with zero mention of the Ukraine war following a Lavrov controversy, proving once again that geopolitical summits love to dodge the elephant in the room [Read more](https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches).
+• Trump told world leaders that the US is officially rejecting AI over-regulation, because nothing screams progress quite like a free-for-all [Read more](https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates).
+
 ## 🤖 Tech & AI
-• The AI debt bubble is getting so wild that SpaceX might accidentally walk away with a two trillion dollar monopoly on data-center infrastructure [Read more](https://www.nextbigfuture.com/2026/12/ai-debt-crisis-handing-spacex-a-2-trillion-monopoly.html).
-• Meanwhile, Anthropic CEO Dario Amodei is warning that the tech is terrifyingly unpredictable, which is great for our collective anxiety [Read more](https://biztoc.com/x/becf0e6a272c9994).
-• If you need further proof we are living in a simulation, AI-generated viking slop is invading the internet with unsettling far-right undertones [Read more](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/), and glitchy chat bots are literally stranding hikers in the wilderness [Read more](https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers). Maybe just talk to a human.
+• AI agent swarms are hitting a wall of busywork, proving that even digital assistants are great at looking productive while actually just spinning their wheels [Read more](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/).
+• Tuesday Labs is betting that making a robot look cute instead of like the Terminator is the secret cheat code to getting hardware into our living rooms [Read more](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/).
+• Meta finally dropped a Windows app for its buzzy Muse AI agent on the Microsoft Store, so you can now procrastinate with generative tech directly from your desktop [Read more](https://www.theverge.com/games/1056824/meta-muse-windows-app).
 
 ## 💪 Health & Wellness
-• New medical research shows promising hormone therapies and GLP-1s are making actual headway in reducing breast cancer recurrence risks [Read more](https://www.healthline.com/health-news/three-therapies-reduce-breast-cancer-recurrence).
-• Period-tracking apps are proving to be diagnostic lifesavers, helping young women catch early signs of cancer and manage chronic conditions that traditionally get ignored [Read more](https://nypost.com/2026/11/17/health/period-tracker-apps-are-helping-women-diagnose-and-manage-diseases/).
-• Mindy Kaling is getting refreshingly candid about why using GLP-1s for weight loss has felt liberating for her [Read more](https://www.healthline.com/health-news/mindy-kaling-reveals-glp-1-for-weight-loss), while experts are reminding everyone that 80 percent of women suffer from uterine fibroids in silence [Read more](https://www.cbsnews.com/news/fibroids-women-healthful/) — time to stop whispering about women's health.
+• The FDA just expanded approval for the oral GLP-1 drug Foundayo for Type 2 diabetes, giving patients a pill-based alternative to injections [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes).
+• Experts are finally shouting about uterine fibroids affecting up to 80 percent of women, because suffering in silence is officially out of style [Read more](https://www.cbsnews.com/news/fibroids-women-healthful/).
 
 ## 🇮🇳 India
-• Narendra Modi is in Toronto meeting with Prime Minister Mark Carney to lock down a provisional trade deal and nearly a dozen new agreements [ref:3, 9]. 
-• Back home, domestic travel is a mess as an IndiGo glitch sent Mumbai-Delhi airfares soaring to a ridiculous 33,000 rupees [Read more](https://www.ndtv.com/india-news/as-mumbai-delhi-airfares-touch-rs-33-000-amid-indigo-glitch-a-special-train-announced-12462096#publisher=newsstand).
-• Political drama is also heating up within the INDIA bloc as members publicly slam DMK for backing the BJP delimitation formula [Read more](https://www.thehindu.com/news/national/tamil-nadu/india-bloc-leaders-criticise-dmk-for-supporting-bjps-delimitation-formula/article71814553.ece).
+• PM Modi is busy playing global statesman at the G20 in Miami, juggling energy security, fossil fuels, and a whole lot of international bonding [Read more](https://www.ndtv.com/india-news/energy-security-is-key-priority-pm-modi-at-g20-summit-in-miami-12469400#publisher=newsstand).
+• India and the EU are gearing up to sign the mother of all deals during Modi's visit to Brussels, which is diplomacy speak for a massive economic flex [Read more](https://www.ndtv.com/india-news/india-eu-to-sign-landmark-trade-deal-wednesday-26-eu-leaders-expected-at-dinner-for-pm-modi-12469488#publisher=newsstand).
+• Modi is also heading to Canada to meet Prime Minister Mark Carney for joint remarks, officially thawing a diplomatic deep freeze that's been stuck in 2015 [Read more](https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282).
 
-TODAY'S TAKEAWAY: The AI financial and reliability bubble is finally bursting into plain sight, while high-stakes diplomacy is reshaping trade from Ottawa to New Delhi.
+TODAY'S TAKEAWAY: Global leaders are carving up the future of AI and trade at the G20, while Modi turns Brussels and Canada into a masterclass in diplomatic speed-dating.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 16:42 UAE time
+Generated at 21:02 UAE time
