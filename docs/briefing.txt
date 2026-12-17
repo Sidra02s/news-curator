@@ -1,31 +1,31 @@
 
        SIDRA'S MORNING BRIEFING
-       Tuesday, December 15, 2026
+       Thursday, December 17, 2026
 -----------------------------
 
 
+Sidra's Morning Briefing — Thursday, December 17, 2026
+
 ## 🌍 World & Politics
-• The G20 wrapped up its declaration with zero mention of the Ukraine war following a Lavrov controversy, proving once again that geopolitical summits love to dodge the elephant in the room [Read more](https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches).
-• Trump told world leaders that the US is officially rejecting AI over-regulation, because nothing screams progress quite like a free-for-all [Read more](https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates).
+• US envoys Witkoff and Kushner traveled to Belarus to witness a prisoner exchange, keeping diplomatic channels active in the ongoing Ukraine conflict [Read more](https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange).
+• Canada's spy chief has stated that Iran is likely behind recent attacks on synagogues and a US consulate [Read more](https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china).
 
 ## 🤖 Tech & AI
-• AI agent swarms are hitting a wall of busywork, proving that even digital assistants are great at looking productive while actually just spinning their wheels [Read more](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/).
-• Tuesday Labs is betting that making a robot look cute instead of like the Terminator is the secret cheat code to getting hardware into our living rooms [Read more](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/).
-• Meta finally dropped a Windows app for its buzzy Muse AI agent on the Microsoft Store, so you can now procrastinate with generative tech directly from your desktop [Read more](https://www.theverge.com/games/1056824/meta-muse-windows-app).
+• Former researchers from OpenAI and Anthropic have alleged under oath that both companies compromised safety standards to stay competitive [Read more](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/). This is a big deal because it confirms our worst suspicions that commercial greed is overriding AI safety.
+• Google has backed down and scrapped its plan to force schools to allow AI summaries in search products following an FTC settlement [Read more](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc).
+• OpenAI is apparently figuring out that AI agents need to get simpler after years of unnecessary hype and shifting development themes [Read more](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview).
 
 ## 💪 Health & Wellness
-• The FDA just expanded approval for the oral GLP-1 drug Foundayo for Type 2 diabetes, giving patients a pill-based alternative to injections [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes).
-• Experts are finally shouting about uterine fibroids affecting up to 80 percent of women, because suffering in silence is officially out of style [Read more](https://www.cbsnews.com/news/fibroids-women-healthful/).
+• The FDA has expanded approval for the oral GLP-1 medication Foundayo to treat Type 2 diabetes [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes).
 
 ## 🇮🇳 India
-• PM Modi is busy playing global statesman at the G20 in Miami, juggling energy security, fossil fuels, and a whole lot of international bonding [Read more](https://www.ndtv.com/india-news/energy-security-is-key-priority-pm-modi-at-g20-summit-in-miami-12469400#publisher=newsstand).
-• India and the EU are gearing up to sign the mother of all deals during Modi's visit to Brussels, which is diplomacy speak for a massive economic flex [Read more](https://www.ndtv.com/india-news/india-eu-to-sign-landmark-trade-deal-wednesday-26-eu-leaders-expected-at-dinner-for-pm-modi-12469488#publisher=newsstand).
-• Modi is also heading to Canada to meet Prime Minister Mark Carney for joint remarks, officially thawing a diplomatic deep freeze that's been stuck in 2015 [Read more](https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282).
+• The death toll in the tragic West Bengal mine blast at Chinakuri has jumped to 33, with the mine manager now arrested [Read more](https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece). PM Modi has announced ex-gratia payments for the victims' families [Read more](https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece).
+• Trump and Modi had a bizarrely lighthearted exchange at the G20, where Trump endorsed Modi for the 2029 polls and jokingly offered to run against him [ref:1, 3].
 
-TODAY'S TAKEAWAY: Global leaders are carving up the future of AI and trade at the G20, while Modi turns Brussels and Canada into a masterclass in diplomatic speed-dating.
+TODAY'S TAKEAWAY: Whistleblower allegations expose how AI labs are quietly tossing safety protocols out the window just to win the corporate race.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 21:02 UAE time
+Generated at 07:59 UAE time
