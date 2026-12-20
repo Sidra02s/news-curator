@@ -1,36 +1,33 @@
 
        SIDRA'S MORNING BRIEFING
-       Saturday, December 19, 2026
+       Sunday, December 20, 2026
 -----------------------------
 
 
-Good morning, Sidra. Here is your news briefing, stripped of all the boring bits.
+Good morning, Sidra. Here is your sharp, no-nonsense briefing for today.
 
-🌍 World & Politics
-• Zelenskyy hints that upcoming truces with Russia might actually lead to a real, longer ceasefire [Read more](https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire). Let us hope diplomacy finally wins out over destruction.
-• British politician Miliband is publicly warning the US not to kickstart a fresh round of hostilities against Iran [Read more](https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran). Because the last thing we need right now is another global escalation.
+World & Politics
+• Zelenskyy sees a glimmer of hope that upcoming truces with Russia might finally lead to a longer ceasefire [Read more](https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire). Let us not hold our breath just yet.
+• Romania is pointing fingers with absolute certainty, declaring Russia is entirely behind the recent drone attacks in the Black Sea [Read more](https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea). 
 
-🤖 Tech & AI
-• A top Google AI researcher just quit with a dramatic warning about an AI Chernobyl, demanding an immediate industry slowdown [Read more](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown). Listen to the people actually building the machines before they accidentally code our doom.
-• Google is coughing up a cool billion and letting US schools turn off AI mode to settle an FTC dispute [ref:8, 12]. Meanwhile, digital rights groups have launched a browser extension to strip those annoying AI summaries out of search entirely [Read more](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/).
-• Doctors are deeply worried that AI could accidentally harm patients, yet they are still busy training the models anyway [Read more](https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai). Irony is dead, and algorithms killed it.
+Tech & AI
+• Google DeepMind researcher Neel Nanda just dramatically resigned, warning of an AI Chernobyl and urging the industry to hit the brakes [Read more](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) [Read more](https://timesofindia.indiatimes.com/life-style/people/we-got-lucky-with-chain-of-thought-google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns-is-technology-really-advancing-too-fast/articleshow/136870564.cms). When the people building the machine tell you to run, you should probably listen.
+• Anthropic is locking down its AI research under the guise of safety, though critics are side-eyeing them and asking if it is just a dirty trick to kneecap competitors [Read more](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/). 
+• The Electronic Frontier Foundation is so over Google forcing AI summaries down our throats that they built a browser extension to strip them out entirely [Read more](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/). Finally, someone fighting the real fight.
 
-💄 Fashion & Beauty
-• Rosie Huntington-Whiteley swears she cannot live without a specific high-end hair oil for glossy, touchable locks [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/). Add it to the endless cart of celebrity beauty secrets we do not strictly need.
+Fashion & Beauty
+• Rosie Huntington-Whiteley claims she literally cannot survive without one specific luxury hair oil [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/). If it does not magically cure split ends and bad life choices, we are passing.
+• India's 2026 beauty report is in, showing sunscreen adoption finally scaling up, a massive surge in men actually washing their faces, and everyone hoarding luxury lipstick minis [Read more](https://nextbigwhat.com/india-beauty-personal-care-buying-trends-2026/). 
 
-💪 Health & Wellness
-• A massive global study confirms that terrible diets packed with salt and lacking fruit are driving millions of preventable cardiovascular deaths [Read more](https://www.healthline.com/health-news/not-enough-fruit-too-much-salt-driving-disease-related-deaths). Put down the ultra-processed snacks and grab an apple.
-• The FDA just expanded approval for the oral GLP-1 medication Foundayo to treat type 2 diabetes [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes). The weight loss and metabolic drug revolution keeps marching forward.
+India
+• Modi is catching flak from the opposition over a contentious US deal following Trump's tariff claims [Read more](https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html). Just another standard day in Indian political theater.
+• Delhi is stirring up genuine anger in Kashmir by appointing five unelected members to the regional assembly, with critics calling it a blatant power grab to sideline Muslim legislators [Read more](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly). 
+• The classic Indian IT job dream is quietly dying as AI aggressively devours entry-level cognitive grunt work [Read more](https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485#publisher=newsstand). This one actually matters for the future economy, so pay attention.
 
-🇮🇳 India
-• Modi just wrapped up his G20 Miami visit and headed to Brussels, while back home the opposition is screaming surrender over a fierce new Trump tariff claim [Read more](https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html). Political theatre is exhausting, and the spin is working overtime.
-• A tragic mine explosion in West Bengal has rescue teams scrambling to recover bodies and search for trapped workers [Read more](https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece). This is a grim reminder of how often worker safety takes a backseat in heavy industry.
-• New Delhi just appointed five unelected members to the regional assembly in Kashmir, triggering furious local backlash over attempts to neuter Muslim legislators [Read more](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly). It is a deeply cynical power play that will only deepen regional anger.
-
-TODAY'S TAKEAWAY: The AI panic is officially going mainstream, with high-profile resignations, billions in regulatory fines, and browser extensions designed to block the bots.
+TODAY'S TAKEAWAY: The AI panic is officially moving from tech blogs to actual resignations and economic reality, so buckle up.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 07:18 UAE time
+Generated at 07:28 UAE time
