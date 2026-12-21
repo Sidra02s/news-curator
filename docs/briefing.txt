@@ -1,33 +1,33 @@
 
        SIDRA'S MORNING BRIEFING
-       Sunday, December 20, 2026
+       Monday, December 21, 2026
 -----------------------------
 
 
-Good morning, Sidra. Here is your sharp, no-nonsense briefing for today.
+## 🌍 World & Politics
+• Ukraine urges families to evacuate a besieged city under a brief Christmas truce, because war doesn't take holidays [Read more](https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce).
+• Israeli politics are getting messier as the security minister accuses Netanyahu of inciting hatred against the police during protests [Read more](https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates).
 
-World & Politics
-• Zelenskyy sees a glimmer of hope that upcoming truces with Russia might finally lead to a longer ceasefire [Read more](https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire). Let us not hold our breath just yet.
-• Romania is pointing fingers with absolute certainty, declaring Russia is entirely behind the recent drone attacks in the Black Sea [Read more](https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea). 
+## 🤖 Tech & AI
+• India is officially lonelier or just more fatalistic, as astrology app downloads doubled while dating apps dropped 15 percent [Read more](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/).
+• OpenAI claims an experimental model built its own AI daughter and started writing poetry, which is either a cute PR stunt or the prequel to a sci-fi horror movie [Read more](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift).
+• A top Google AI researcher just resigned warning of an AI Chernobyl, proving that the people actually building this stuff are terrified of it [Read more](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown).
 
-Tech & AI
-• Google DeepMind researcher Neel Nanda just dramatically resigned, warning of an AI Chernobyl and urging the industry to hit the brakes [Read more](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown) [Read more](https://timesofindia.indiatimes.com/life-style/people/we-got-lucky-with-chain-of-thought-google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns-is-technology-really-advancing-too-fast/articleshow/136870564.cms). When the people building the machine tell you to run, you should probably listen.
-• Anthropic is locking down its AI research under the guise of safety, though critics are side-eyeing them and asking if it is just a dirty trick to kneecap competitors [Read more](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/). 
-• The Electronic Frontier Foundation is so over Google forcing AI summaries down our throats that they built a browser extension to strip them out entirely [Read more](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/). Finally, someone fighting the real fight.
+## 💄 Fashion & Beauty
+• Rosie Huntington-Whiteley swears by a specific hair oil for glossy locks, in case your 2026 routine needed a celebrity stamp of approval [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/).
+• India's beauty habits shifted this year toward more sunscreen, surging men's face wash sales, and luxury makeup minis [Read more](https://nextbigwhat.com/india-beauty-personal-care-buying-trends-2026/).
 
-Fashion & Beauty
-• Rosie Huntington-Whiteley claims she literally cannot survive without one specific luxury hair oil [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/). If it does not magically cure split ends and bad life choices, we are passing.
-• India's 2026 beauty report is in, showing sunscreen adoption finally scaling up, a massive surge in men actually washing their faces, and everyone hoarding luxury lipstick minis [Read more](https://nextbigwhat.com/india-beauty-personal-care-buying-trends-2026/). 
+## 💪 Health & Wellness
+• A massive new global study confirms poor diets packed with salt and lacking fruit drive millions of preventable cardiovascular deaths [Read more](https://www.healthline.com/health-news/not-enough-fruit-too-much-salt-driving-disease-related-deaths).
 
-India
-• Modi is catching flak from the opposition over a contentious US deal following Trump's tariff claims [Read more](https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html). Just another standard day in Indian political theater.
-• Delhi is stirring up genuine anger in Kashmir by appointing five unelected members to the regional assembly, with critics calling it a blatant power grab to sideline Muslim legislators [Read more](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly). 
-• The classic Indian IT job dream is quietly dying as AI aggressively devours entry-level cognitive grunt work [Read more](https://www.ndtv.com/india-news/indias-it-job-dream-fades-as-ai-takes-over-entry-level-roles-report-12489485#publisher=newsstand). This one actually matters for the future economy, so pay attention.
+## 🇮🇳 India
+• Modi is facing fierce opposition and surrender accusations after a US deal following Trump's tariff claims [Read more](https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html).
+• Kashmir is furious after New Delhi appointed five unelected members to the regional assembly, a blatant move to dilute Muslim lawmakers' power [Read more](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly).
 
-TODAY'S TAKEAWAY: The AI panic is officially moving from tech blogs to actual resignations and economic reality, so buckle up.
+TODAY'S TAKEAWAY: AI models are spawning poetry children while tech insiders warn of impending doom, but in India, everyone is just consulting the stars instead of swiping on dating apps.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 07:28 UAE time
+Generated at 08:14 UAE time
