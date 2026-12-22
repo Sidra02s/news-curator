@@ -1,33 +1,33 @@
 
        SIDRA'S MORNING BRIEFING
-       Monday, December 21, 2026
+       Tuesday, December 22, 2026
 -----------------------------
 
 
 ## 🌍 World & Politics
-• Ukraine urges families to evacuate a besieged city under a brief Christmas truce, because war doesn't take holidays [Read more](https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce).
-• Israeli politics are getting messier as the security minister accuses Netanyahu of inciting hatred against the police during protests [Read more](https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates).
+• Ukraine claims it clawed back 100 square kilometers of frontline territory in the eastern Donbas region, proving this grinding war is far from over [Read more](https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas).
+• Human rights experts are desperately urging Oman to halt the wrongful deportation of former Guantanamo Yemenis [Read more](https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis).
 
 ## 🤖 Tech & AI
-• India is officially lonelier or just more fatalistic, as astrology app downloads doubled while dating apps dropped 15 percent [Read more](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/).
-• OpenAI claims an experimental model built its own AI daughter and started writing poetry, which is either a cute PR stunt or the prequel to a sci-fi horror movie [Read more](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift).
-• A top Google AI researcher just resigned warning of an AI Chernobyl, proving that the people actually building this stuff are terrified of it [Read more](https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown).
+• Microsoft boss Satya Nadella is calling out AI labs for aggressively creating cybersecurity disasters and then charging enterprises to fix them [Read more](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/). This hypocrisy is getting exhausting.
+• OpenAI is hunting for test partners for an unreleased heavy hitter called GPT-Ada while simultaneously loosening restrictions for cyber defenders [Read more](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) [Read more](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/). Meanwhile, another Google DeepMind researcher just walked out over safety and pacing concerns [Read more](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/).
+• Anthropic dropped new Claude models with controversial restrictions on AI research [Read more](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions), because nothing says progress like putting handcuffs on the scientists.
 
 ## 💄 Fashion & Beauty
-• Rosie Huntington-Whiteley swears by a specific hair oil for glossy locks, in case your 2026 routine needed a celebrity stamp of approval [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/).
-• India's beauty habits shifted this year toward more sunscreen, surging men's face wash sales, and luxury makeup minis [Read more](https://nextbigwhat.com/india-beauty-personal-care-buying-trends-2026/).
+• Rosie Huntington-Whiteley swears she physically cannot live without a specific glossy hair oil [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/). Add it to the cart or keep scrolling, Sidra.
 
 ## 💪 Health & Wellness
-• A massive new global study confirms poor diets packed with salt and lacking fruit drive millions of preventable cardiovascular deaths [Read more](https://www.healthline.com/health-news/not-enough-fruit-too-much-salt-driving-disease-related-deaths).
+• A massive global study confirms that our terrible diets heavy on salt and light on fruit are driving millions of completely preventable deaths [Read more](https://www.healthline.com/health-news/not-enough-fruit-too-much-salt-driving-disease-related-deaths). Eat an apple today, please.
+• The FDA just expanded approval for the oral GLP-1 medication Foundayo to treat type two diabetes [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes).
 
 ## 🇮🇳 India
-• Modi is facing fierce opposition and surrender accusations after a US deal following Trump's tariff claims [Read more](https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html).
-• Kashmir is furious after New Delhi appointed five unelected members to the regional assembly, a blatant move to dilute Muslim lawmakers' power [Read more](https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly).
+• Prime Minister Modi slammed Congress over poverty records, boasting that his government lifted 50 crore people out of poverty in twelve years [Read more](https://www.thehindu.com/news/national/uttar-pradesh/prime-minister-narendra-modi-uttar-pradesh-visit-assembly-elections-2027/article71844259.ece). Naturally, Amit Shah is already predicting Congress will suffer its 100th electoral defeat [Read more](https://m.economictimes.com/news/politics-and-nation/amit-shah-calls-rahul-gandhi-biggest-challenge-to-india-predicts-congresss-100th-electoral-defeat-after-upcoming-polls/articleshow/136899502.cms).
+• The opposition INDIA alliance is looking pretty messy lately as internal bickering over delimitation and reservations strains party cohesion [Read more](https://timesofindia.indiatimes.com/blogs/the-india-alliance-in-disarray/articleshow/136910114.cms). Meanwhile, Parliament is completely deadlocked with the usual shouting matches [Read more](https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece).
 
-TODAY'S TAKEAWAY: AI models are spawning poetry children while tech insiders warn of impending doom, but in India, everyone is just consulting the stars instead of swiping on dating apps.
+TODAY'S TAKEAWAY: Big Tech hypocrisy is peaking as execs call out the exact cybersecurity dumpster fires they are profiting from.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 08:14 UAE time
+Generated at 08:19 UAE time
