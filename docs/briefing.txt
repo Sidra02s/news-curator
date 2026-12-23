@@ -1,33 +1,30 @@
 
        SIDRA'S MORNING BRIEFING
-       Tuesday, December 22, 2026
+       Wednesday, December 23, 2026
 -----------------------------
 
 
 ## 🌍 World & Politics
-• Ukraine claims it clawed back 100 square kilometers of frontline territory in the eastern Donbas region, proving this grinding war is far from over [Read more](https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas).
-• Human rights experts are desperately urging Oman to halt the wrongful deportation of former Guantanamo Yemenis [Read more](https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis).
+• Ukraine just hit Russia with its first domestically made ballistic missile while the IMF sounds alarms over mounting national debt [Read more](https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt).
+• Trump claims he has no immediate plans for Iran after a security meeting, which is reassuring for about five minutes [Read more](https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago).
 
 ## 🤖 Tech & AI
-• Microsoft boss Satya Nadella is calling out AI labs for aggressively creating cybersecurity disasters and then charging enterprises to fix them [Read more](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/). This hypocrisy is getting exhausting.
-• OpenAI is hunting for test partners for an unreleased heavy hitter called GPT-Ada while simultaneously loosening restrictions for cyber defenders [Read more](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/) [Read more](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/). Meanwhile, another Google DeepMind researcher just walked out over safety and pacing concerns [Read more](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/).
-• Anthropic dropped new Claude models with controversial restrictions on AI research [Read more](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions), because nothing says progress like putting handcuffs on the scientists.
-
-## 💄 Fashion & Beauty
-• Rosie Huntington-Whiteley swears she physically cannot live without a specific glossy hair oil [Read more](https://pagesix.com/2026/12/17/style/rosie-huntington-whiteley-swears-by-wella-beautiful-hair-oil/). Add it to the cart or keep scrolling, Sidra.
+• Microsoft CEO Satya Nadella is finally calling out AI labs for engineering a cybersecurity crisis just to profit off fixing it [Read more](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/). This matters because the people building the tech are laughing all the way to the bank while the rest of us get hacked.
+• Meanwhile, nurses are rebelling against hospital AI push because it is actually making their jobs harder instead of helping [Read more](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns).
+• Meta is already facing an antitrust complaint in India over WhatsApp AI integration before it even gets comfortable [Read more](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/).
 
 ## 💪 Health & Wellness
-• A massive global study confirms that our terrible diets heavy on salt and light on fruit are driving millions of completely preventable deaths [Read more](https://www.healthline.com/health-news/not-enough-fruit-too-much-salt-driving-disease-related-deaths). Eat an apple today, please.
-• The FDA just expanded approval for the oral GLP-1 medication Foundayo to treat type two diabetes [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes).
+• A major global study confirms that too much salt and not enough fruit are quietly driving millions of preventable deaths from cardiovascular disease [Read more](https://www.healthline.com/health-news/not-enough-fruit-too-much-salt-driving-disease-related-deaths). Put down the chips and pick up an apple, Sidra.
+• The FDA just expanded approval for oral GLP-1 medication Foundayo to treat type 2 diabetes [Read more](https://www.healthline.com/health-news/fda-approves-foundayo-oral-glp-for-type-2-diabetes).
 
 ## 🇮🇳 India
-• Prime Minister Modi slammed Congress over poverty records, boasting that his government lifted 50 crore people out of poverty in twelve years [Read more](https://www.thehindu.com/news/national/uttar-pradesh/prime-minister-narendra-modi-uttar-pradesh-visit-assembly-elections-2027/article71844259.ece). Naturally, Amit Shah is already predicting Congress will suffer its 100th electoral defeat [Read more](https://m.economictimes.com/news/politics-and-nation/amit-shah-calls-rahul-gandhi-biggest-challenge-to-india-predicts-congresss-100th-electoral-defeat-after-upcoming-polls/articleshow/136899502.cms).
-• The opposition INDIA alliance is looking pretty messy lately as internal bickering over delimitation and reservations strains party cohesion [Read more](https://timesofindia.indiatimes.com/blogs/the-india-alliance-in-disarray/articleshow/136910114.cms). Meanwhile, Parliament is completely deadlocked with the usual shouting matches [Read more](https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece).
+• The opposition INDIA alliance is looking pretty messy lately as Congress squabbles with partners over delimitation and reservations [Read more](https://timesofindia.indiatimes.com/blogs/the-india-alliance-in-disarray/articleshow/136910114.cms).
+• Amit Shah is calling Rahul Gandhi the biggest challenge to India while the BJP gears up for upcoming state polls with plenty of chest-thumping [Read more](https://m.economictimes.com/news/politics-and-nation/amit-shah-calls-rahul-gandhi-biggest-challenge-to-india-predicts-congresss-100th-electoral-defeat-after-upcoming-polls/articleshow/136899502.cms).
 
-TODAY'S TAKEAWAY: Big Tech hypocrisy is peaking as execs call out the exact cybersecurity dumpster fires they are profiting from.
+TODAY'S TAKEAWAY: Tech leaders are cashing in on cyber chaos they created, while our diets remain our own worst enemy.
 
 -----------------------------
 
 
 ─────────────────────────────────────
-Generated at 08:19 UAE time
+Generated at 08:09 UAE time
